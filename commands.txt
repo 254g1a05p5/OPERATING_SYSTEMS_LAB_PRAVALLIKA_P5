@@ -1,0 +1,15 @@
+    1  date
+    2  date +%Y
+    3  date +%M
+    4  who
+    5  whoami
+    6  tty
+    7  uname
+    8  uname -r
+    9  uname -n
+   10  echo
+   11  echo "txt"
+   12  echo $HOME
+   13  pwd
+   14  mkdir dir
+   15  history > commands.txt
